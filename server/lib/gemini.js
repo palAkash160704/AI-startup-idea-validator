@@ -47,7 +47,8 @@ class AIClient {
         }
 
         try {
-            console.log('🤖 Calling Groq API (Llama 3.3 70B)...');
+            const model = process.env.GROQ_MODEL || 'openai/gpt-oss-120b';
+            console.log(`🤖 Calling Groq API (${model})...`);
 
             const messages = [];
             if (systemContext) {
@@ -56,7 +57,7 @@ class AIClient {
             messages.push({ role: 'user', content: prompt });
 
             const response = await this.client.chat.completions.create({
-                model: 'llama-3.3-70b-versatile',
+                model,
                 messages,
                 temperature: 0.7,
                 max_tokens: 4096

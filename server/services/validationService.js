@@ -182,7 +182,7 @@ function generateFallbackIdeaClarity(startupData) {
         }],
         clarifyingQuestions: [],
         ideaClarityScore: 5,
-        _notice: 'AI analysis unavailable. Please configure GEMINI_API_KEY for full analysis.'
+        _notice: 'AI analysis unavailable. Please verify your GROQ_API_KEY and model configuration for full analysis.'
     };
 }
 
@@ -196,7 +196,7 @@ function generateFallbackMarketAnalysis(startupData) {
         willingnessToPay: { assessment: 'unknown', factors: [] },
         dataLimitations: ['AI analysis unavailable', 'Manual market research required'],
         marketScore: 5,
-        _notice: 'AI analysis unavailable. Please configure GEMINI_API_KEY for full analysis.'
+        _notice: 'AI analysis unavailable. Please verify your GROQ_API_KEY and model configuration for full analysis.'
     };
 }
 
@@ -217,7 +217,7 @@ function generateFallbackCompetitorAnalysis(startupData) {
         marketSaturation: { isSaturated: false, explanation: 'Unable to determine' },
         competitiveAdvantage: null,
         competitorScore: 5,
-        _notice: 'AI analysis unavailable. Please configure GEMINI_API_KEY for full analysis.'
+        _notice: 'AI analysis unavailable. Please verify your GROQ_API_KEY and model configuration for full analysis.'
     };
 }
 
@@ -240,7 +240,7 @@ function generateFallbackSuccessProbability(startupData) {
         negativeFactors: [{ factor: 'Limited analysis available', impact: 'Unknown' }],
         industryBaseRate: 'Average startup success rate: ~10-20%',
         disclaimer: 'This is a rough estimate based on industry averages. AI analysis unavailable.',
-        _notice: 'AI analysis unavailable. Please configure GEMINI_API_KEY for full analysis.'
+        _notice: 'AI analysis unavailable. Please verify your GROQ_API_KEY and model configuration for full analysis.'
     };
 }
 
@@ -268,7 +268,7 @@ function generateFallbackRiskAnalysis(startupData) {
         ],
         criticalRisks: ['Requires detailed AI analysis'],
         riskScore: 5,
-        _notice: 'AI analysis unavailable. Please configure GEMINI_API_KEY for full analysis.'
+        _notice: 'AI analysis unavailable. Please verify your GROQ_API_KEY and model configuration for full analysis.'
     };
 }
 
@@ -284,7 +284,7 @@ function generateFallbackBusinessFeasibility(startupData) {
         economicallyViable: true,
         viabilityExplanation: 'Detailed analysis requires AI',
         feasibilityScore: 5,
-        _notice: 'AI analysis unavailable. Please configure GEMINI_API_KEY for full analysis.'
+        _notice: 'AI analysis unavailable. Please verify your GROQ_API_KEY and model configuration for full analysis.'
     };
 }
 
@@ -322,12 +322,12 @@ function generateFallbackVerdict(startupData, allResults) {
         criticalWeaknesses: ['Unable to identify without full analysis'],
         pivotSuggestions: null,
         nextSteps: [
-            'Configure GEMINI_API_KEY for full AI analysis',
+            'Verify GROQ_API_KEY and model configuration for full AI analysis',
             'Conduct customer discovery interviews',
             'Build MVP for market validation'
         ],
-        finalStatement: 'This is a preliminary assessment. For comprehensive analysis, please configure the Gemini API key.',
-        _notice: 'AI analysis unavailable. Please configure GEMINI_API_KEY for full analysis.'
+        finalStatement: 'This is a preliminary assessment. For comprehensive analysis, please verify your Groq API key and model configuration.',
+        _notice: 'AI analysis unavailable. Please verify your GROQ_API_KEY and model configuration for full analysis.'
     };
 }
 
